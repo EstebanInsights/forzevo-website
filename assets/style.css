@@ -1,0 +1,152 @@
+/* Forzevo website. Plain CSS, no build step. Light and dark follow the visitor's iPhone/Mac setting. */
+/* Inter Display (SIL Open Font License, assets/fonts/Inter-LICENSE.txt), served from forzevo.com: no font service. */
+@font-face { font-family: "Inter Display"; src: url("/assets/fonts/InterDisplay-Regular.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter Display"; src: url("/assets/fonts/InterDisplay-SemiBold.woff2") format("woff2"); font-weight: 500 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Inter Display"; src: url("/assets/fonts/InterDisplay-ExtraBold.woff2") format("woff2"); font-weight: 800 900; font-style: normal; font-display: swap; }
+:root {
+  color-scheme: light dark;
+  --orange: #F75A10;          /* brand orange (buttons, icon) */
+  --orange-text: #B83D04;     /* orange for small text on light backgrounds (5:1 contrast) */
+  --bg: #F2F2F7;
+  --card: #FFFFFF;
+  --text: #1C1C1E;
+  --text-2: #5E5E63;
+  --separator: rgba(60, 60, 67, 0.16);
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
+  --green: #1F7A35;
+  --red: #C8102E;
+  --indigo: #4B49C8;
+  --blue: #0062CC;
+  --radius: 22px;
+  --font: "Inter Display", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-rounded: var(--font);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --orange-text: #FF8A4C;
+    --bg: #000000;
+    --card: #1C1C1E;
+    --text: #F5F5F7;
+    --text-2: #AEAEB2;
+    --separator: rgba(84, 84, 88, 0.6);
+    --shadow: none;
+    --green: #4CD964;
+    --red: #FF6961;
+    --indigo: #8E8CFF;
+    --blue: #4DA3FF;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1.0625rem;       /* 17 px, like iOS body text */
+  line-height: 1.55;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--orange-text); text-underline-offset: 2px; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+
+/* Header */
+.site-header { padding: 18px 0; }
+.site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-family: var(--font-rounded); font-weight: 700; font-size: 1.25rem; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.site-nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.9375rem; }
+.site-nav a { color: var(--text-2); text-decoration: none; font-weight: 500; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--text); }
+.site-nav .lang { color: var(--orange-text); font-weight: 600; }
+
+/* Hero */
+.hero { text-align: center; padding: 40px 0 28px; }
+.app-icon { width: 128px; height: 128px; border-radius: 29px; box-shadow: 0 10px 30px rgba(247, 90, 16, 0.28); }
+.hero h1 { font-family: var(--font-rounded); font-size: clamp(2.5rem, 8vw, 3.5rem); line-height: 1.05; margin: 22px 0 6px; letter-spacing: -0.02em; }
+.tagline { color: var(--orange-text); font-weight: 600; font-size: 1.25rem; margin: 0 0 14px; }
+.lead { color: var(--text-2); font-size: 1.1875rem; max-width: 34em; margin: 0 auto 26px; }
+.actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.button { display: inline-block; padding: 14px 26px; border-radius: 999px; font-weight: 700; font-size: 1.0625rem; text-decoration: none; }
+.button.primary { background: var(--orange); color: #FFFFFF; }
+.button.primary:hover { background: #E04E08; }
+.button.secondary { background: var(--card); color: var(--text); box-shadow: inset 0 0 0 1px var(--separator); }
+.note { color: var(--text-2); font-size: 0.9375rem; margin-top: 14px; }
+
+/* Cards */
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin: 24px 0; }
+.card { background: var(--card); border-radius: var(--radius); padding: 22px 22px 20px; box-shadow: var(--shadow); }
+.card h2, .card h3 { display: flex; align-items: center; gap: 9px; margin: 0 0 8px; font-size: 1.1875rem; line-height: 1.3; }
+.card h2 svg, .card h3 svg { flex: none; width: 24px; height: 24px; }
+.card p { margin: 0 0 8px; color: var(--text-2); }
+.card p:last-child { margin-bottom: 0; }
+.card ul { margin: 0; padding-left: 1.2em; color: var(--text-2); }
+.card li + li { margin-top: 4px; }
+.t-orange { color: var(--orange-text); }
+.t-green { color: var(--green); }
+.t-red { color: var(--red); }
+.t-indigo { color: var(--indigo); }
+.t-blue { color: var(--blue); }
+
+.section-title { font-size: 1.5rem; margin: 40px 0 6px; letter-spacing: -0.01em; }
+.section-sub { color: var(--text-2); margin: 0 0 8px; }
+
+/* Long text (privacy, support, beta) */
+.page-head { padding: 28px 0 8px; }
+.page-head h1 { font-size: clamp(2rem, 6vw, 2.5rem); line-height: 1.1; margin: 0 0 8px; letter-spacing: -0.02em; }
+.updated { color: var(--text-2); margin: 0; font-size: 0.9375rem; }
+.prose h2 { font-size: 1.3125rem; margin: 36px 0 8px; line-height: 1.3; }
+.prose h3 { font-size: 1.0625rem; margin: 22px 0 4px; }
+.prose p, .prose li { color: var(--text); }
+.prose ul, .prose ol { padding-left: 1.3em; }
+.prose li + li { margin-top: 6px; }
+.prose .card { margin: 20px 0; }
+.prose .card h2 { margin-top: 0; }
+.prose .card li { color: var(--text); }
+.prose table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 0.9375rem; display: block; overflow-x: auto; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--separator); }
+.prose th { color: var(--text-2); font-weight: 600; }
+
+/* Drafts only: points for the lawyer (.review) and facts the owner must make true (.review.todo).
+   Every one must be resolved and removed before the policy is published. */
+.review { border-left: 4px solid var(--indigo); background: var(--card); border-radius: 12px; padding: 10px 14px; margin: 10px 0; font-size: 0.9375rem; color: var(--text-2); }
+.review strong { color: var(--indigo); }
+.review.todo { border-left-color: var(--red); }
+.review.todo strong { color: var(--red); }
+
+/* FAQ */
+.faq details { background: var(--card); border-radius: 16px; margin: 10px 0; box-shadow: var(--shadow); }
+.faq summary { cursor: pointer; padding: 16px 44px 16px 18px; font-weight: 600; list-style: none; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: ""; position: absolute; right: 20px; top: 50%; width: 9px; height: 9px; border-right: 2.5px solid var(--text-2); border-bottom: 2.5px solid var(--text-2); transform: translateY(-70%) rotate(45deg); transition: transform 0.2s; }
+.faq details[open] summary::after { transform: translateY(-30%) rotate(225deg); }
+.faq details > div { padding: 0 18px 16px; color: var(--text-2); }
+.faq details > div p { margin: 0 0 8px; }
+.faq details > div p:last-child { margin-bottom: 0; }
+
+.contact { text-align: center; }
+.contact .button { margin-top: 8px; }
+
+/* Footer */
+.site-footer { margin-top: 56px; padding: 26px 0 40px; border-top: 1px solid var(--separator); color: var(--text-2); font-size: 0.875rem; }
+.site-footer nav { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 10px; }
+.site-footer a { color: var(--text-2); }
+.site-footer p { margin: 4px 0; }
+
+@media (max-width: 420px) {
+  .wrap { padding: 0 16px; }
+  .site-nav { gap: 14px; }
+  .button { width: 100%; text-align: center; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
