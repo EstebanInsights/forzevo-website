@@ -115,13 +115,6 @@ a:focus-visible, .button:focus-visible { outline: 3px solid var(--orange); outli
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--separator); }
 .prose th { color: var(--text-2); font-weight: 600; }
 
-/* Drafts only: points for the lawyer (.review) and facts the owner must make true (.review.todo).
-   Every one must be resolved and removed before the policy is published. */
-.review { border-left: 4px solid var(--indigo); background: var(--card); border-radius: 12px; padding: 10px 14px; margin: 10px 0; font-size: 0.9375rem; color: var(--text-2); }
-.review strong { color: var(--indigo); }
-.review.todo { border-left-color: var(--red); }
-.review.todo strong { color: var(--red); }
-
 /* FAQ */
 .faq details { background: var(--card); border-radius: 16px; margin: 10px 0; box-shadow: var(--shadow); }
 .faq summary { cursor: pointer; padding: 16px 44px 16px 18px; font-weight: 600; list-style: none; position: relative; }
