@@ -11,7 +11,7 @@ document.addEventListener("keydown", function (event) {
   if (event.key === "Escape" && menu) { menu.removeAttribute("open"); menu.querySelector("summary").focus(); }
 });
 (function () {
-  // The bar is see-through at the top of the page and gets its dark glass once the page moves.
+  // The bar is see-through at the top of the page and gets its white glass once the page moves.
   var bar = document.querySelector(".top");
   function mark() { bar.classList.toggle("scrolled", window.scrollY > 12); }
   addEventListener("scroll", mark, { passive: true });
