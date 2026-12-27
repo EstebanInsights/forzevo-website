@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Forzevo Blog: nutrition, training and sleep, explained calmly</title>
+  <link>https://forzevo.com/blog/</link>
+  <description>Practical articles on calories, protein, strength training and sleep. No hype, clear steps, and sources you can check.</description>
+  <language>en</language>
+  <atom:link href="https://forzevo.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>How much protein do you need per day?</title>
+    <link>https://forzevo.com/blog/protein-per-day/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/protein-per-day/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>A clear daily protein range for your weight and goal, how to spread it over your meals, and what a normal day of eating looks like.</description>
+  </item>
+  <item>
+    <title>Calorie deficit: how it works and how to set yours</title>
+    <link>https://forzevo.com/blog/calorie-deficit/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/calorie-deficit/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>What a calorie deficit is, how big it should be, a worked example, and why the scale rarely follows the maths from one week to the next.</description>
+  </item>
+  <item>
+    <title>How to find your maintenance calories</title>
+    <link>https://forzevo.com/blog/maintenance-calories/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/maintenance-calories/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>Estimate your maintenance calories in three steps, then use your own food log and weight to correct the number. With a worked example.</description>
+  </item>
+  <item>
+    <title>How many steps a day are enough?</title>
+    <link>https://forzevo.com/blog/steps-per-day/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/steps-per-day/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Training</category>
+    <description>What large studies say about 5,000, 7,000 and 10,000 steps, how to choose your own target, and simple ways to walk more every day.</description>
+  </item>
+  <item>
+    <title>How many sets per muscle group per week?</title>
+    <link>https://forzevo.com/blog/sets-per-muscle/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/sets-per-muscle/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Training</category>
+    <description>A practical weekly set range for beginners and experienced lifters, how to count sets honestly, and how to split them over your sessions.</description>
+  </item>
+  <item>
+    <title>Progressive overload: how to get stronger every month</title>
+    <link>https://forzevo.com/blog/progressive-overload/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/progressive-overload/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Training</category>
+    <description>What progressive overload means, a simple rule for adding weight or repetitions, and what to do when a lift stops moving for a few weeks.</description>
+  </item>
+  <item>
+    <title>How much water should you drink a day?</title>
+    <link>https://forzevo.com/blog/water-per-day/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/water-per-day/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>Realistic daily amounts for men and women, what counts besides plain water, how to adjust for training and heat, and signs worth watching.</description>
+  </item>
+  <item>
+    <title>Sleep and muscle: why your nights matter as much as your sets</title>
+    <link>https://forzevo.com/blog/sleep-and-muscle/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/sleep-and-muscle/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Sleep</category>
+    <description>How sleep affects strength, muscle and fat loss, how many hours to aim for, and a simple evening routine for people who train.</description>
+  </item>
+  <item>
+    <title>Why your weight goes up and down from day to day</title>
+    <link>https://forzevo.com/blog/weight-fluctuations/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/weight-fluctuations/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>Salt, carbs, training, hormones: what really moves the scale overnight, and how to read your weight trend without worrying about one number.</description>
+  </item>
+  <item>
+    <title>Your first week with Forzevo: seven days, one habit at a time</title>
+    <link>https://forzevo.com/blog/first-week-with-forzevo/</link>
+    <guid isPermaLink="true">https://forzevo.com/blog/first-week-with-forzevo/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Using Forzevo</category>
+    <description>A calm plan for your first seven days: what to log first, what can wait, and how to read your rings without aiming for perfect days.</description>
+  </item>
+</channel>
+</rss>

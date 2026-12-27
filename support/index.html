@@ -8,26 +8,44 @@
   <link rel="canonical" href="https://forzevo.com/support/">
   <link rel="alternate" hreflang="en" href="https://forzevo.com/support/">
   <link rel="alternate" hreflang="fr" href="https://forzevo.com/fr/support/">
-  <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="alternate" hreflang="x-default" href="https://forzevo.com/support/">
+  <meta name="theme-color" content="#0C0812">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:site_name" content="Forzevo">
+  <meta property="og:title" content="Support · Forzevo">
+  <meta property="og:description" content="Answers to common questions about Forzevo, and how to contact support.">
+  <meta property="og:image" content="https://forzevo.com/assets/og-en.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://forzevo.com/support/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/assets/icon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-48.png" sizes="48x48" type="image/png">
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/style.css">
-  <script src="/assets/site.js" defer></script>
+  <link rel="alternate" type="application/rss+xml" title="Forzevo Blog" href="/blog/feed.xml">
+  <link rel="preload" href="/assets/fonts/InterDisplay-ExtraBold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/InterDisplay-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/site.css?v=9270a5b5">
+  <script>document.documentElement.classList.add("js")</script>
+  <script src="/assets/site.js?v=9270a5b5" defer></script>
 </head>
-<body>
-  <header class="site-header">
+<body class="text support">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
     <div class="wrap">
-      <a class="brand" href="/" aria-label="Forzevo home"><img src="/assets/icon.svg" alt="" width="32" height="32">Forzevo</a>
-      <nav class="site-nav" aria-label="Main">
-        <a href="/support/" aria-current="page">Support</a>
-        <a href="/privacy/">Privacy</a>
-        <a class="lang" href="/fr/support/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
-      </nav>
+      <a class="logo" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30">Forzevo</a>
+      <nav class="links" aria-label="Main"><a href="/#day">Features</a><a href="/#pro">Pro</a><a href="/blog/">Blog</a><a href="/support/" aria-current="page">Support</a><a class="lang" href="/fr/support/" hreflang="fr" lang="fr" data-lang="fr">Français</a></nav>
+      <details class="menu">
+        <summary><span class="bars" aria-hidden="true"></span><span class="sr">Menu</span></summary>
+        <nav aria-label="Main"><a href="/#day">Features</a><a href="/#pro">Pro</a><a href="/blog/">Blog</a><a href="/support/" aria-current="page">Support</a><a class="lang" href="/fr/support/" hreflang="fr" lang="fr" data-lang="fr">Français</a></nav>
+      </details>
     </div>
   </header>
-
-  <main class="wrap">
+  <main id="main">
+    <div class="wash" aria-hidden="true"></div>
+    <div class="doc prose">
     <div class="page-head">
       <h1>Support</h1>
       <p class="updated">Answers to common questions. Can't find yours? Write to <a href="mailto:support@forzevo.com">support@forzevo.com</a>.</p>
@@ -112,19 +130,19 @@
       <a class="button primary" href="mailto:support@forzevo.com?subject=Forzevo%20support">support@forzevo.com</a>
       <p class="note">Privacy questions: <a href="mailto:privacy@forzevo.com">privacy@forzevo.com</a></p>
     </section>
+    </div>
   </main>
-
-  <footer class="site-footer">
+  <footer class="bottom">
     <div class="wrap">
-      <nav aria-label="Footer">
-        <a href="/">Home</a>
-        <a href="/support/">Support</a>
-        <a href="/privacy/">Privacy policy</a>
-        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a>
-        <a href="/fr/support/" hreflang="fr" lang="fr" data-lang="fr">Français</a>
-      </nav>
-      <p>Questions? <a href="mailto:support@forzevo.com">support@forzevo.com</a></p>
-      <p>© 2026 Esteban Le Comte. Apple, Apple Health, Apple Watch, iCloud and iPhone are trademarks of Apple Inc.</p>
+      <div class="row">
+        <div>
+          <a class="logo" href="/"><img src="/assets/logo.svg" alt="" width="30" height="30" loading="lazy">Forzevo</a>
+          <p class="motto">Strength that progresses.</p>
+        </div>
+        <nav aria-label="Footer"><a href="/support/" aria-current="page">Support</a><a href="/privacy/">Privacy policy</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use</a><a href="/blog/">Blog</a><a href="mailto:support@forzevo.com">support@forzevo.com</a><a class="lang" href="/fr/support/" hreflang="fr" lang="fr" data-lang="fr">Français</a></nav>
+      </div>
+      <p class="legal">Screens show sample data. Forzevo shows estimates and insights, not medical advice.</p>
+      <p class="legal">© 2026 Esteban Le Comte. Apple, the Apple logo, App Store, Apple Health, Apple Watch, iCloud and iPhone are trademarks of Apple Inc.</p>
     </div>
   </footer>
 </body>

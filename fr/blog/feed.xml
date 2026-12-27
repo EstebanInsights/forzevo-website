@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Blog Forzevo : nutrition, entraînement et sommeil</title>
+  <link>https://forzevo.com/fr/blog/</link>
+  <description>Des articles pratiques sur les calories, les protéines, la musculation et le sommeil. Des étapes claires et des sources à vérifier.</description>
+  <language>fr</language>
+  <atom:link href="https://forzevo.com/fr/blog/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Combien de protéines par jour ?</title>
+    <link>https://forzevo.com/fr/blog/combien-de-proteines-par-jour/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/combien-de-proteines-par-jour/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>Une fourchette claire selon votre poids et votre objectif, comment la répartir sur vos repas, et à quoi ressemble une journée normale.</description>
+  </item>
+  <item>
+    <title>Déficit calorique : le comprendre et fixer le vôtre</title>
+    <link>https://forzevo.com/fr/blog/deficit-calorique/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/deficit-calorique/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>Ce qu’est un déficit calorique, sa bonne taille, un exemple chiffré, et pourquoi la balance suit rarement le calcul d’une semaine à l’autre.</description>
+  </item>
+  <item>
+    <title>Comment calculer vos calories de maintien</title>
+    <link>https://forzevo.com/fr/blog/calories-de-maintien/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/calories-de-maintien/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>Estimez vos calories de maintien en trois étapes, puis corrigez le chiffre grâce à votre journal et à votre poids. Avec un exemple complet.</description>
+  </item>
+  <item>
+    <title>Combien de pas par jour faut-il faire ?</title>
+    <link>https://forzevo.com/fr/blog/combien-de-pas-par-jour/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/combien-de-pas-par-jour/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Entraînement</category>
+    <description>Ce que disent les grandes études sur 5 000, 7 000 et 10 000 pas, comment choisir votre objectif, et des idées simples pour marcher plus.</description>
+  </item>
+  <item>
+    <title>Combien de séries par muscle et par semaine ?</title>
+    <link>https://forzevo.com/fr/blog/combien-de-series-par-muscle/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/combien-de-series-par-muscle/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Entraînement</category>
+    <description>Une fourchette pratique selon votre niveau, une façon honnête de compter vos séries, et comment les répartir sur vos séances de la semaine.</description>
+  </item>
+  <item>
+    <title>Surcharge progressive : gagner en force mois après mois</title>
+    <link>https://forzevo.com/fr/blog/surcharge-progressive/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/surcharge-progressive/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Entraînement</category>
+    <description>Ce qu’est la surcharge progressive, une règle simple pour ajouter du poids ou des répétitions, et que faire quand un exercice stagne.</description>
+  </item>
+  <item>
+    <title>Combien d’eau faut-il boire par jour ?</title>
+    <link>https://forzevo.com/fr/blog/combien-d-eau-par-jour/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/combien-d-eau-par-jour/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>Des quantités réalistes pour les femmes et les hommes, ce qui compte en plus de l’eau, et comment ajuster selon le sport et la chaleur.</description>
+  </item>
+  <item>
+    <title>Sommeil et musculation : vos nuits comptent autant que vos séries</title>
+    <link>https://forzevo.com/fr/blog/sommeil-et-musculation/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/sommeil-et-musculation/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Sommeil</category>
+    <description>L’effet du sommeil sur la force, les muscles et la perte de graisse, le nombre d’heures à viser, et une routine du soir quand on s’entraîne.</description>
+  </item>
+  <item>
+    <title>Pourquoi votre poids varie d’un jour à l’autre</title>
+    <link>https://forzevo.com/fr/blog/pourquoi-le-poids-varie/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/pourquoi-le-poids-varie/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Nutrition</category>
+    <description>Sel, glucides, entraînement, hormones : ce qui fait vraiment bouger la balance en une nuit, et comment lire la tendance de votre poids.</description>
+  </item>
+  <item>
+    <title>Votre première semaine avec Forzevo, un jour à la fois</title>
+    <link>https://forzevo.com/fr/blog/premiere-semaine-avec-forzevo/</link>
+    <guid isPermaLink="true">https://forzevo.com/fr/blog/premiere-semaine-avec-forzevo/</guid>
+    <pubDate>Mon, 28 Dec 2026 08:00:00 GMT</pubDate>
+    <category>Utiliser Forzevo</category>
+    <description>Un plan calme pour vos sept premiers jours : quoi noter d’abord, ce qui peut attendre, et comment lire vos anneaux sans viser la perfection.</description>
+  </item>
+</channel>
+</rss>
